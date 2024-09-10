@@ -1,6 +1,4 @@
-## Gestión de Productos para Tienda de Accesorios para Mascotas
-
-### Descripción
+### Funcionamiento sotware
 
 Este software está desarrollado para optimizar la gestión y administración de productos en una tienda especializada en accesorios para mascotas. Está diseñado para mejorar la eficiencia operativa y proporcionar una experiencia de usuario superior mediante varias funcionalidades clave.
 

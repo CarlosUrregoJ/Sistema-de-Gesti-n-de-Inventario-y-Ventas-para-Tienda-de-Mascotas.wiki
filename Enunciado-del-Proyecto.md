@@ -1,3 +1,9 @@
+## Gestión de Productos para Tienda de Accesorios para Mascotas
+
+### Descripción
+
+Este software está desarrollado para optimizar la gestión y administración de productos en una tienda especializada en accesorios para mascotas. Está diseñado para mejorar la eficiencia operativa y proporcionar una experiencia de usuario superior mediante varias funcionalidades clave.
+
 ### Funcionalidades
 
 - **Control del Inventario**
@@ -24,6 +30,9 @@
 - **Generación y Almacenamiento de Facturas**
   - Emite facturas detalladas para cada transacción y conserva copias digitales para futuras referencias.
 
+- **Gestión de Roles y Permisos**
+  - **Cuenta Administradora:** Se establecerá una cuenta administradora con la capacidad de asignar roles a otros usuarios. Esta cuenta podrá definir usuarios como **administradores** o **trabajadores**, gestionando así los permisos y accesos dentro del sistema.
+
 ### Seguridad
 
 Para garantizar la seguridad de la información, el software utiliza cifrado de datos con **PKCE** (Proof Key for Code Exchange), protegiendo la información sensible durante su almacenamiento y transmisión. Se implementan protocolos de seguridad robustos para prevenir accesos no autorizados y posibles brechas de seguridad.
@@ -33,5 +42,6 @@ Para garantizar la seguridad de la información, el software utiliza cifrado de 
 - **Eficiencia Operativa:** Mejora la gestión del inventario y de los precios, asegurando una administración más ágil y efectiva.
 - **Experiencia del Cliente:** Ofrece un sistema detallado para rastrear las compras y preferencias, proporcionando un servicio más personalizado.
 - **Seguridad de Datos:** Protege toda la información sensible con técnicas avanzadas de cifrado, garantizando la integridad y confidencialidad de los datos.
+- **Gestión de Roles:** Permite una administración eficaz de los permisos y accesos de los usuarios a través de la cuenta administradora.
 
 Este software está diseñado para abordar las necesidades específicas de una tienda de accesorios para mascotas, optimizando tanto las operaciones internas como la experiencia del cliente.

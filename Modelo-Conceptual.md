@@ -1,1 +1,3 @@
-[![Modelo-conceptual.png](https://i.postimg.cc/hGqTw936/Modelo-conceptual.png)](https://postimg.cc/9DJDwq2Y)
+<p align="center">
+  <img src="https://i.postimg.cc/hGqTw936/Modelo-conceptual.png" alt="Modelo Conceptual">
+</p>

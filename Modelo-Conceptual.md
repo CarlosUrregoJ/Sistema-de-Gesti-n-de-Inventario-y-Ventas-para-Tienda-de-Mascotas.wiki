@@ -1,1 +1,1 @@
-Escribir modelo conseptual
+[![Modelo-conceptual.png](https://i.postimg.cc/hGqTw936/Modelo-conceptual.png)](https://postimg.cc/9DJDwq2Y)

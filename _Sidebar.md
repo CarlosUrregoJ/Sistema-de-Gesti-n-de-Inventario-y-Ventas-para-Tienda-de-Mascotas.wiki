@@ -4,3 +4,4 @@
 
 ## Análisis
 1. [Requerimientos](./Requerimientos)
+2. [Casos de uso]

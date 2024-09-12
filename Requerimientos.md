@@ -8,22 +8,23 @@
 | **RQ-02**  | Actualizar la cantidad disponible de productos tras cada venta o reposición.                      | Administrador | Administrador que actualizan inventario después de transacciones. |
 | **RQ-03**  | Notificar cuando el stock de un producto esté por debajo de un umbral definido.                   | Administrador | Administrador que recibe alertas de bajo inventario. |
 | **RQ-04**  | Permitir la actualización de precios de productos.                                                | Administrador | Administrador que modifica precios de productos. |
-| **RQ-05**  | Facilitar la creación y aplicación de descuentos o promociones a productos específicos.           | Administrador | Administrador que crea y aplica descuentos. |
+| **RQ-05**  | Facilitar la creación con descuentos o promociones en productos específicos.           | Administrador | Administrador que crea y aplica descuentos. |
 | **RQ-06**  | Permitir cambios en descripciones, imágenes y características de productos.                       | Administrador | Administrador que actualizan información de productos. |
-| **RQ-07**  | Proporcionar una interfaz fácil de usar para la edición de información de productos.              | Administrador | Administrador que usan la interfaz para modificar productos. |
+| **RQ-07**  | Realizar una interfaz fácil de usar para la edición de información de productos.              | Administrador | Administrador que usan la interfaz para modificar productos. |
 | **RQ-08**  | Guardar cada transacción de venta.                                                                 | Administrador, Trabajador | Administrador y Trabajador que registran ventas. |
 | **RQ-09**  | Permitir la consulta del historial de compras por cliente y por mascota.                          | Administrador, Trabajador | Administrador y Trabajador que consultan historial de compras. |
-| **RQ-10**  | Generar recomendaciones basadas en el historial de compras y preferencias del cliente.             | Administrador, Trabajador | Administrador y Trabajador que ofrecen recomendaciones personalizadas. |
-| **RQ-11**  | Mostrar una vista general del inventario con actualización en tiempo real.                       | Administrador | Administrador que visualiza el inventario en tiempo real. |
-| **RQ-12**  | Ofrecer opciones para filtrar y buscar productos específicos en el inventario.                    | Administrador | Administrador que buscan y filtran productos. |
-| **RQ-13**  | Registrar detalles de cada venta, incluyendo cliente, productos y monto total.                    | Administrador, Trabajador | Administrador y Trabajador que documentan ventas. |
-| **RQ-14**  | Generar informes y resúmenes de ventas para análisis.                                             | Administrador, Trabajador | Administrador y Trabajador que crean informes de ventas. |
+| **RQ-10**  | Generar recomendaciones basadas en el historial de compras y preferencias del cliente.            | Administrador, Trabajador | Administrador y Trabajador que ofrecen recomendaciones personalizadas. |
+| **RQ-11**  | Mostrar una vista general del inventario con actualización en tiempo real.                        | Administrador | Administrador que visualiza el inventario en tiempo real. |
+| **RQ-12**  | permitir filtrar y buscar productos específicos en el inventario.                                 | Administrador | Administrador que buscan y filtran productos. |
+| **RQ-13**  | Registrar detalles de cada venta, incluyendo cliente, productos , fecha y monto total.            | Administrador, Trabajador | Administrador y Trabajador que documentan ventas. |
+| **RQ-14**  | Generar informes de ventas mensuales para análisis.                                               | Administrador, Trabajador | Administrador y Trabajador que crean informes de ventas. |
 | **RQ-15**  | Guardar datos de contacto y detalles de las mascotas.                                             | Administrador, Trabajador | Administrador y Trabajador que registran información de clientes y mascotas. |
-| **RQ-16**  | Proporcionar análisis sobre patrones de compra y gasto.                                           | Administrador | Administrador que analiza patrones de compra. |
+| **RQ-16**  | Generar análisis sobre patrones de compra y gasto de cada cliente.                                | Administrador             | Administrador que analiza patrones de compra. |
 | **RQ-17**  | Generar facturas detalladas para cada transacción.                                                | Administrador, Trabajador | Administrador y Trabajador que emiten facturas. |
 | **RQ-18**  | Conservar copias digitales de las facturas para futuras referencias.                              | Administrador, Trabajador | Administrador y Trabajador que almacenan facturas digitalmente. |
-| **RQ-19**  | Crear y gestionar una cuenta administradora con capacidad para asignar roles y permisos.           | Administrador | Administrador que configuran roles y permisos. |
-| **RQ-20**  | Permitir la definición de roles como administradores o trabajadores y gestionar sus permisos.     | Administrador | Administrador que definen y ajustan roles y permisos. |
+| **RQ-19**  | Enviar copia digital de la factura generada por cliente                                           | Administrador, Trabajador | Administrador y Trabajador que almacenan facturas digitalmente. |
+| **RQ-20**  | Crear una cuenta administradora con capacidad para asignar roles y permisos.                      | Administrador | Administrador que configuran roles y permisos. |
+| **RQ-21**  | Permitir la definición de roles como administradores o trabajadores y gestionar sus permisos.     | Administrador | Administrador que definen y ajustan roles y permisos. |
 
 ## Requerimientos No Funcionales
 

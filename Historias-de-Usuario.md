@@ -1,3 +1,3 @@
 | Código  | Nombre                       | Descripción                                                                                                                                      | Responsable   |
 |---------|------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|---------------|
-| HU001   | Registrar entrada de productos | Como administrador de inventarios, quiero poder registrar la entrada de nuevos productos al sistema para mantener el inventario actualizado y asegurar que las existencias se reflejen correctamente en tiempo real. | @Administrador |
+| [CU01](CU01.md) | Registrar entrada de productos | Como administrador de inventarios, quiero poder registrar la entrada de nuevos productos al sistema para mantener el inventario actualizado y asegurar que las existencias se reflejen correctamente en tiempo real. | @Administrador |

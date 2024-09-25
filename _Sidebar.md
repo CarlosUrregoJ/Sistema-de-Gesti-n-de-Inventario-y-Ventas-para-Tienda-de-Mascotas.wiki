@@ -14,5 +14,5 @@
 3. [Diagrama de componentes](Diagrama-de-componentes)
 
 ## Plan de Pruebas 
-2. [Plan en tabla ](Plan-en-tabla)
+2. [Plan](Plan)
 

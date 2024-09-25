@@ -10,7 +10,7 @@
 ## Diseño 
 
 1. [Diagrama de usos](Diagrama-de-usos)
-2. [Diagrama de clases](Diagrama-de-clases-UML)
+2. [Diagrama de clases (UML)](Diagrama-de-clases-(UML))
 3. [Diagrama de componentes](Diagrama-de-componentes)
 
 ## Plan de Pruebas 

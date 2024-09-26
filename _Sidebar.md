@@ -11,6 +11,7 @@
 1. [Diagrama de casos de usos](Diagrama-de-caos-de-usos)
 2. [Diagrama de clases (UML)](Diagrama-de-clases-(UML))
 3. [Diagrama de entidad relación](Diagrama-de-entidad-relación)
+4. [Diagrama de componentes](Diagrama-de-componentes)
 ## Plan de Pruebas 
 1. [Plan](Plan)
 

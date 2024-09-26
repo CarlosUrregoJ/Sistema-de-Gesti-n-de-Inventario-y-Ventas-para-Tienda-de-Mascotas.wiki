@@ -5,11 +5,10 @@
 ## Análisis
 1. [Requerimientos](./Requerimientos)
 2. [Casos de uso](Casos-de-uso)
-3. [Historias de usuario](Historias-de-Usuario)
 
 ## Diseño 
 
-1. [Diagrama de usos](Diagrama-de-usos)
+1. [Diagrama de casos de usos](Diagrama-de-caos-de-usos)
 2. [Diagrama de clases (UML)](Diagrama-de-clases-(UML))
 3. [Diagrama de componentes](Diagrama-de-componentes)
 4. [Diagrama de entidad relación](Diagrama-de-entidad-relación)

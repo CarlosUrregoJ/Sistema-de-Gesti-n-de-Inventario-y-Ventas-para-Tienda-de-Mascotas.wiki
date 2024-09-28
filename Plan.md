@@ -1,18 +1,14 @@
 # Test Plan - Sistema de Gestión de Inventario para Tienda de Mascotas
 
-## 1. Introducción
-
-Este documento describe el plan de pruebas para el sistema de gestión de inventarios y ventas de una tienda de mascotas.
-
-## 2. Alcance
+## 1. Alcance
 
 Las pruebas incluyen la gestión de productos, ventas, clientes, mascotas y facturación.
 
-## 3. Estrategia de Pruebas
+## 2. Estrategia de Pruebas
 
 Las pruebas cubren pruebas funcionales y no funcionales, dividiendo las pruebas en unitarias, integración y de sistema.
 
-## 4. Casos de Uso y Casos de Prueba
+## 3. Casos de Uso y Casos de Prueba
 
 | **Caso de Uso (CU)** | **Nombre del Caso de Prueba (CP)** | **Descripción del Caso de Prueba**                                                  | **Entradas**                                       | **Resultados esperados**                                        |
 |----------------------|-----------------------------------|-----------------------------------------------------------------------------------|--------------------------------------------------|----------------------------------------------------------------|
@@ -32,17 +28,17 @@ Las pruebas cubren pruebas funcionales y no funcionales, dividiendo las pruebas 
 | CU14                 | CP14: Crear facturas                | Probar que se generen facturas detalladas para cada venta.                          | Datos de la venta                                  | La factura se genera con los detalles correctos.                |
 | CU15                 | CP15: Definir roles y permisos      | Validar que un administrador pueda definir roles y gestionar permisos para usuarios. | Roles, permisos, ID de usuario                     | Los roles y permisos se aplican correctamente.                  |
 
-## 5. Criterios de Aceptación
+## 4. Criterios de Aceptación
 
 - Los módulos deben cumplir con los requisitos funcionales especificados.
 - Las pruebas unitarias deben tener una tasa de éxito del 100%.
 - No se permitirán defectos críticos o altos antes del lanzamiento.
 
-## 6. Criterios de Salida
+## 5. Criterios de Salida
 
 Las pruebas se considerarán completas cuando todos los casos de prueba estén ejecutados y se cumplan los criterios de aceptación.
 
-## 7. Roles y Responsabilidades
+## 6. Roles y Responsabilidades
 
 | **Rol**            | **Responsabilidad**                                                      |
 |--------------------|--------------------------------------------------------------------------|
@@ -51,13 +47,13 @@ Las pruebas se considerarán completas cuando todos los casos de prueba estén e
 | Administrador      | Definir roles y permisos en el sistema.                                  |
 | Gerente de Proyecto| Monitorear el progreso de las pruebas y garantizar que se cumplan plazos. |
 
-## 8. Herramientas de Prueba
+## 7. Herramientas de Prueba
 
 - Sistema de gestión de pruebas: JIRA o similar.
 - Sistema de control de versiones: GitHub para gestionar el código del proyecto.
 
 
-
+-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 
 # Plan de Pruebas - Sistema de Gestión de Inventarios para Tienda de Mascotas

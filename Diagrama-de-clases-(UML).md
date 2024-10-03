@@ -1,1 +1,4 @@
-![Diagrama en blanco](https://github.com/user-attachments/assets/1a16c734-dda4-4e2d-8225-bc889c3ac298)
+<p align="center">
+  <img src="https://i.ibb.co/gwpNW3w/Captura-de-pantalla-2024-10-03-185603.png" alt="Diagrama en blanco">
+</p>
+

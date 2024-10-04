@@ -1,3 +1,4 @@
-
-![Diagrama en blanco(2)](https://github.com/user-attachments/assets/186fc27f-2749-4e00-adcc-8ee9135b9d16)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/dd09365f-4a6a-4894-9008-373c301f41e1" alt="Img">
+</p>
 

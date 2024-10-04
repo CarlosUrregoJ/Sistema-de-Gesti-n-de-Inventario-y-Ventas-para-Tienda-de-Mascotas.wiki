@@ -1,4 +1,1 @@
-<p align="center">
-  <img src="https://i.ibb.co/QMGkQXm/Captura-de-pantalla-2024-10-03-190219.png" alt="Diagrama en blanco">
-</p>
-
+![Img](https://github.com/user-attachments/assets/2d4ca745-04e4-41c2-bc95-3a0597adc334)

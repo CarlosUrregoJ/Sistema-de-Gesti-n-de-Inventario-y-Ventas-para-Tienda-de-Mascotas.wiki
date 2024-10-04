@@ -13,5 +13,5 @@
 3. [Diagrama de entidad relación](Diagrama-de-entidad-relación)
 4. [Diagrama de componentes](Diagrama-de-componentes)
 ## Fuentes 
-1. [Plan](Plan)
+1. [Plan de pruebas](Plan-de-pruebas)
 

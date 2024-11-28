@@ -1,1 +1,1 @@
-[FORMATO.PLAN.DE.PRUEBAS.1.docx](https://github.com/user-attachments/files/17720951/FORMATO.PLAN.DE.PRUEBAS.1.docx)
+[CASO DE PRUEBA PARA LA HISTORIA DE USUARIO (1.2).docx](https://github.com/user-attachments/files/17952275/CASO.DE.PRUEBA.PARA.LA.HISTORIA.DE.USUARIO.1.2.docx)

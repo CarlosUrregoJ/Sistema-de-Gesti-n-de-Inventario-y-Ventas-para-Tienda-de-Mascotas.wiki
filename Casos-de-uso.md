@@ -2,7 +2,7 @@
 
 | Código | Nombre corto                         | Prioridad |
 |--------|--------------------------------------|-----------|
-| CU01   | Gestionar productos                  | Alta      |
+| CU01 (#cu01)  | Gestionar productos                  | Alta      |
 | CU02   | Notificar stock bajo                 | Media     |
 | CU03   | Administrar descuentos/promociones   | Baja      |
 | CU04   | Consultar historial de compras       | Media     |

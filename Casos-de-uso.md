@@ -1,5 +1,4 @@
 ## Casos de Uso
-## Casos de Uso
 
 | Código                          | Nombre corto                                  | Prioridad |
 |---------------------------------|----------------------------------------------|-----------|
@@ -14,3 +13,5 @@
 | [CU09](#cu09---gestionar-datos-de-clientes-y-mascotas) | Gestionar datos de clientes y mascotas       | Baja      |
 | [CU10](#cu10---administrar-roles-y-permisos) | Administrar roles y permisos                 | Media     |
 
+-------------------------------------------------------------------------------------------------------------------------------------------------
+##  CU01 - Gestionar productos
